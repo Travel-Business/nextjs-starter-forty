@@ -1,7 +1,10 @@
 .DS_Store
 .next
-.vscode
 out/
 node_modules
 yarn.lock
 package-lock.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
